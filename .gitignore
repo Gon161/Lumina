@@ -1,0 +1,86 @@
+# =========================
+# Node / React
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# =========================
+# Laravel / PHP
+# =========================
+/vendor/
+/node_modules/
+
+# Laravel env
+.env
+.env.backup
+.env.production
+
+# Laravel storage
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+
+# Cache
+/bootstrap/cache/*.php
+
+# Composer
+composer.lock
+
+# PHPUnit
+/phpunit.xml
+
+# Laravel Mix / Vite
+/public/build
+/public/hot
+/public/storage
+
+# Sail
+docker-compose.override.yml
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# IDE
+.phpunit.result.cache
+
+# =========================
+# General
+# =========================
+*.swp
+*.swo
+*~
